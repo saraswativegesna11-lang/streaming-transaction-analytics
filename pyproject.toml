@@ -1,0 +1,16 @@
+[project]
+name = "streaming-transaction-analytics"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["pyspark>=3.5"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
